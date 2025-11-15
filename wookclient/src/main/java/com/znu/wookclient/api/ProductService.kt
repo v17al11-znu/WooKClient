@@ -56,6 +56,7 @@ internal interface ProductService {
         @Query("featured") featured: Boolean? = null,
         @Query("category") category: String? = null,
         @Query("tag") tag: String? = null,
+        @Query("brand") brand: String? = null,
         @Query("shipping_class") shippingClass: String? = null,
         @Query("attribute") attribute: String? = null,
         @Query("attribute_term") attributeTerm: String? = null,

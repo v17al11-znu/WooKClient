@@ -42,6 +42,7 @@ interface ProductRepository {
      * @param featured Flag to only show featured products.
      * @param category Category term filter.
      * @param tag Tag term filter.
+     * @param brand Brand term filter.
      * @param shippingClass Shipping class filter.
      * @param attribute Attribute slug used for term filtering.
      * @param attributeTerm Attribute term identifier filter.
@@ -73,6 +74,7 @@ interface ProductRepository {
         featured: Boolean? = null,
         category: String? = null,
         tag: String? = null,
+        brand: String? = null,
         shippingClass: String? = null,
         attribute: String? = null,
         attributeTerm: String? = null,
