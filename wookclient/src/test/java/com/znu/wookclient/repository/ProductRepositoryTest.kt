@@ -63,7 +63,9 @@ class ProductRepositoryTest {
             page = 2,
             perPage = 5,
             category = "10",
-            brand = "24"
+            brand = "24",
+            attribute = listOf("pa_memory", "pa_bus_speed"),
+            attributeTerm = listOf("8", "3200")
         )
 
         val recorded = server.takeRequest()
@@ -73,6 +75,8 @@ class ProductRepositoryTest {
         assertEquals("5", url.queryParameter("per_page"))
         assertEquals("10", url.queryParameter("category"))
         assertEquals("24", url.queryParameter("brand"))
+        assertEquals(listOf("pa_memory", "pa_bus_speed"), url.queryParameterValues("attribute"))
+        assertEquals(listOf("8", "3200"), url.queryParameterValues("attribute_term"))
         assertTrue(result is Result.Success)
         val products = (result as Result.Success<List<Product>>).data
         assertEquals(1, products.size)

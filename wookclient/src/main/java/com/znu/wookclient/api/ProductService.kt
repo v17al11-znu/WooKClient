@@ -58,8 +58,8 @@ internal interface ProductService {
         @Query("tag") tag: String? = null,
         @Query("brand") brand: String? = null,
         @Query("shipping_class") shippingClass: String? = null,
-        @Query("attribute") attribute: String? = null,
-        @Query("attribute_term") attributeTerm: String? = null,
+        @Query("attribute") attribute: List<String>? = null,
+        @Query("attribute_term") attributeTerm: List<String>? = null,
         
         // Price & stock filters
         @Query("on_sale") onSale: Boolean? = null,
