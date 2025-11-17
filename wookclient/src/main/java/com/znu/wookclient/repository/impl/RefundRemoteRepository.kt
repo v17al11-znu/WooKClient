@@ -1,6 +1,6 @@
 package com.znu.wookclient.repository.impl
 
-import com.znu.wookclient.api.RefundService
+import com.znu.wookclient.services.RefundService
 import com.znu.wookclient.model.order.Refund
 import com.znu.wookclient.repository.RefundRepository
 import com.znu.wookclient.util.Result

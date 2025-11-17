@@ -1,6 +1,6 @@
 package com.znu.wookclient.repository.impl
 
-import com.znu.wookclient.api.ProductReviewService
+import com.znu.wookclient.services.ProductReviewService
 import com.znu.wookclient.model.product.ProductReview
 import com.znu.wookclient.repository.ProductReviewRepository
 import com.znu.wookclient.util.Result

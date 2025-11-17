@@ -1,7 +1,7 @@
 package com.znu.wookclient.repository
 
 import com.jakewharton.retrofit2.converter.kotlinx.serialization.asConverterFactory
-import com.znu.wookclient.api.ProductService
+import com.znu.wookclient.services.ProductService
 import com.znu.wookclient.model.product.Product
 import com.znu.wookclient.model.product.ProductAttributeTerm
 import com.znu.wookclient.model.product.ProductCategory
@@ -59,10 +59,24 @@ class ProductRepositoryTest {
             {"id": 1, "name": "Coffee", "price": "12.5"}
         ]"""))
 
-        val result = repository.listProducts(page = 2, perPage = 5, category = "10")
+        val result = repository.listProducts(
+            page = 2,
+            perPage = 5,
+            category = "10",
+            brand = "24",
+            attribute = listOf("pa_memory", "pa_bus_speed"),
+            attributeTerm = listOf("8", "3200")
+        )
 
         val recorded = server.takeRequest()
-        assertEquals("/products?page=2&per_page=5&category=10", recorded.path)
+        val url = recorded.requestUrl!!
+        assertEquals("/products", url.encodedPath)
+        assertEquals("2", url.queryParameter("page"))
+        assertEquals("5", url.queryParameter("per_page"))
+        assertEquals("10", url.queryParameter("category"))
+        assertEquals("24", url.queryParameter("brand"))
+        assertEquals(listOf("pa_memory", "pa_bus_speed"), url.queryParameterValues("attribute"))
+        assertEquals(listOf("8", "3200"), url.queryParameterValues("attribute_term"))
         assertTrue(result is Result.Success)
         val products = (result as Result.Success<List<Product>>).data
         assertEquals(1, products.size)

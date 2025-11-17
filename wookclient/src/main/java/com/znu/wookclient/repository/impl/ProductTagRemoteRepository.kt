@@ -1,6 +1,6 @@
 package com.znu.wookclient.repository.impl
 
-import com.znu.wookclient.api.ProductTagService
+import com.znu.wookclient.services.ProductTagService
 import com.znu.wookclient.model.product.ProductTag
 import com.znu.wookclient.repository.ProductTagRepository
 import com.znu.wookclient.util.Result

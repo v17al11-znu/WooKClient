@@ -1,7 +1,7 @@
 package com.znu.wookclient.repository
 
 import com.jakewharton.retrofit2.converter.kotlinx.serialization.asConverterFactory
-import com.znu.wookclient.api.ProductReviewService
+import com.znu.wookclient.services.ProductReviewService
 import com.znu.wookclient.model.product.ProductReview
 import com.znu.wookclient.repository.impl.ProductReviewRemoteRepository
 import com.znu.wookclient.util.Result

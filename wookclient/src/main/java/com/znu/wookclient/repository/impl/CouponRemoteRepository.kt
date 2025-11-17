@@ -1,6 +1,6 @@
 package com.znu.wookclient.repository.impl
 
-import com.znu.wookclient.api.CouponService
+import com.znu.wookclient.services.CouponService
 import com.znu.wookclient.model.coupon.Coupon
 import com.znu.wookclient.repository.CouponRepository
 import com.znu.wookclient.util.Result

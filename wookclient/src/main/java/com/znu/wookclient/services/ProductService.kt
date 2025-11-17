@@ -1,4 +1,4 @@
-package com.znu.wookclient.api
+package com.znu.wookclient.services
 
 import com.znu.wookclient.model.product.Product
 import com.znu.wookclient.model.product.ProductCategory
@@ -56,9 +56,10 @@ internal interface ProductService {
         @Query("featured") featured: Boolean? = null,
         @Query("category") category: String? = null,
         @Query("tag") tag: String? = null,
+        @Query("brand") brand: String? = null,
         @Query("shipping_class") shippingClass: String? = null,
-        @Query("attribute") attribute: String? = null,
-        @Query("attribute_term") attributeTerm: String? = null,
+        @Query("attribute") attribute: List<String>? = null,
+        @Query("attribute_term") attributeTerm: List<String>? = null,
         
         // Price & stock filters
         @Query("on_sale") onSale: Boolean? = null,

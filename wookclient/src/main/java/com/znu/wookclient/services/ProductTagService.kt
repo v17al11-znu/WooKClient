@@ -1,4 +1,4 @@
-package com.znu.wookclient.api
+package com.znu.wookclient.services
 
 import com.znu.wookclient.model.product.ProductTag
 import com.znu.wookclient.util.Result

@@ -1,6 +1,6 @@
 package com.znu.wookclient.repository.impl
 
-import com.znu.wookclient.api.OrderService
+import com.znu.wookclient.services.OrderService
 import com.znu.wookclient.model.order.Order
 import com.znu.wookclient.repository.OrderRepository
 import com.znu.wookclient.util.Result

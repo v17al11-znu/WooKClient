@@ -1,7 +1,6 @@
 package com.znu.wookclient
 
 import com.jakewharton.retrofit2.converter.kotlinx.serialization.asConverterFactory
-import com.znu.wookclient.api.*
 import com.znu.wookclient.repository.CouponRepository
 import com.znu.wookclient.repository.CustomerRepository
 import com.znu.wookclient.repository.OrderNoteRepository
@@ -18,6 +17,14 @@ import com.znu.wookclient.repository.impl.ProductRemoteRepository
 import com.znu.wookclient.repository.impl.ProductReviewRemoteRepository
 import com.znu.wookclient.repository.impl.ProductTagRemoteRepository
 import com.znu.wookclient.repository.impl.RefundRemoteRepository
+import com.znu.wookclient.services.CouponService
+import com.znu.wookclient.services.CustomerService
+import com.znu.wookclient.services.OrderNoteService
+import com.znu.wookclient.services.OrderService
+import com.znu.wookclient.services.ProductReviewService
+import com.znu.wookclient.services.ProductService
+import com.znu.wookclient.services.ProductTagService
+import com.znu.wookclient.services.RefundService
 import com.znu.wookclient.util.AuthInterceptor
 import com.znu.wookclient.util.HttpLogging
 import com.znu.wookclient.util.LogLevel
