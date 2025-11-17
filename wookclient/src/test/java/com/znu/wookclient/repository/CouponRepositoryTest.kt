@@ -1,7 +1,7 @@
 package com.znu.wookclient.repository
 
 import com.jakewharton.retrofit2.converter.kotlinx.serialization.asConverterFactory
-import com.znu.wookclient.api.CouponService
+import com.znu.wookclient.services.CouponService
 import com.znu.wookclient.model.coupon.Coupon
 import com.znu.wookclient.repository.impl.CouponRemoteRepository
 import com.znu.wookclient.util.Result

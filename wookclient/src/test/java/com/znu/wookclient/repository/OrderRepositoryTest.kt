@@ -1,7 +1,7 @@
 package com.znu.wookclient.repository
 
 import com.jakewharton.retrofit2.converter.kotlinx.serialization.asConverterFactory
-import com.znu.wookclient.api.OrderService
+import com.znu.wookclient.services.OrderService
 import com.znu.wookclient.model.order.Order
 import com.znu.wookclient.model.order.ProductItem
 import com.znu.wookclient.repository.impl.OrderRemoteRepository

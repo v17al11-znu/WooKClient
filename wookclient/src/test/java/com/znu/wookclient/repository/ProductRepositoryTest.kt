@@ -1,7 +1,7 @@
 package com.znu.wookclient.repository
 
 import com.jakewharton.retrofit2.converter.kotlinx.serialization.asConverterFactory
-import com.znu.wookclient.api.ProductService
+import com.znu.wookclient.services.ProductService
 import com.znu.wookclient.model.product.Product
 import com.znu.wookclient.model.product.ProductAttributeTerm
 import com.znu.wookclient.model.product.ProductCategory

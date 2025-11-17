@@ -1,12 +1,11 @@
-package com.znu.wookclient.api
+package com.znu.wookclient.util
 
-import com.znu.wookclient.util.AuthInterceptor
 import okhttp3.OkHttpClient
 import okhttp3.Request
 import okhttp3.mockwebserver.MockResponse
 import okhttp3.mockwebserver.MockWebServer
 import org.junit.After
-import org.junit.Assert.assertEquals
+import org.junit.Assert
 import org.junit.Before
 import org.junit.Test
 import java.util.Base64
@@ -43,7 +42,7 @@ class AuthInterceptorTest {
 
         val recorded = server.takeRequest()
         val expected = "Basic " + Base64.getEncoder().encodeToString("ck_key:cs_secret".toByteArray())
-        assertEquals(expected, recorded.getHeader("Authorization"))
-        assertEquals("application/json", recorded.getHeader("Accept"))
+        Assert.assertEquals(expected, recorded.getHeader("Authorization"))
+        Assert.assertEquals("application/json", recorded.getHeader("Accept"))
     }
 }

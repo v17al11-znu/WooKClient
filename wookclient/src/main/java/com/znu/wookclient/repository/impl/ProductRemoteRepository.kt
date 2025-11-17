@@ -1,8 +1,7 @@
 package com.znu.wookclient.repository.impl
 
-import com.znu.wookclient.api.ProductService
+import com.znu.wookclient.services.ProductService
 import com.znu.wookclient.model.product.Product
-import com.znu.wookclient.model.product.ProductAttributeTerm
 import com.znu.wookclient.model.product.ProductCategory
 import com.znu.wookclient.repository.ProductRepository
 import com.znu.wookclient.util.Result
